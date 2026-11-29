@@ -1,0 +1,6 @@
+# Regenerable outputs: not committed. Cloning and running recreates all of them.
+#   ./train.jl <env>                     → <project>/runs/ (checkpoints, per-seed logs), resources/*.png
+#   experiments/run_optuna.sh <env>      → <project>/runs/optuna/ (study DB, trial checkpoints, logs)
+*/runs/
+*/resources/*.png
+runs_summary/

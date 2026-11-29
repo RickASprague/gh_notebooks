@@ -1,0 +1,17 @@
+[project]
+name = "linear-probe"
+version = "0.1.0"
+description = "Linear probe of frozen DINOv3 / I-JEPA tokens vs SegFormer-B5 on Cityscapes: Python side (teacher cache, Optuna via PythonCall)"
+requires-python = ">=3.13"
+dependencies = ["torch==2.14.1", "transformers>=5", "numpy", "pillow", "optuna", "tensorboard"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

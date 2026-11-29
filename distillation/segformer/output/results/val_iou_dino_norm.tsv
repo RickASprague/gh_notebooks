@@ -1,0 +1,22 @@
+class	probe	teacher
+road	0.9736	0.9809
+sidewalk	0.7971	0.8491
+building	0.8958	0.9218
+wall	0.6067	0.6596
+fence	0.5837	0.6019
+pole	0.3369	0.6006
+traffic light	0.5425	0.6702
+traffic sign	0.6177	0.7475
+vegetation	0.8853	0.9181
+terrain	0.6014	0.6575
+sky	0.9153	0.9416
+person	0.6929	0.7798
+rider	0.5097	0.6150
+car	0.9146	0.9394
+truck	0.8542	0.8775
+bus	0.8729	0.8892
+train	0.8314	0.7571
+motorcycle	0.6283	0.6364
+bicycle	0.6620	0.7403
+mIoU	0.7222	0.7781
+pixacc	0.9422	0.9585
