@@ -1,0 +1,26 @@
+{
+ "env": "lunar_lander",
+ "label": "polyak",
+ "seed": 0,
+ "hyper": {
+  "polyak": true
+ },
+ "successes": 708,
+ "first_success": 152,
+ "last100": 259.19330945589644,
+ "solved_at": 429,
+ "snapshots": {
+  "800": {
+   "mean": 259.98358806279896,
+   "successes": 47
+  },
+  "900": {
+   "mean": 237.88008354039394,
+   "successes": 46
+  },
+  "1000": {
+   "mean": 274.21812330929794,
+   "successes": 50
+  }
+ }
+}

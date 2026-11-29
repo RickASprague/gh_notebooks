@@ -1,0 +1,16 @@
+{
+ "env": "mountain_car",
+ "label": "default",
+ "seed": 0,
+ "hyper": {},
+ "successes": 865,
+ "first_success": 98,
+ "last100": -138.72,
+ "solved_at": null,
+ "snapshots": {
+  "1000": {
+   "mean": -122.17,
+   "successes": 100
+  }
+ }
+}

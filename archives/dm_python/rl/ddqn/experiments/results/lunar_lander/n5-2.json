@@ -1,0 +1,26 @@
+{
+ "env": "lunar_lander",
+ "label": "n5",
+ "seed": 2,
+ "hyper": {
+  "n": 5
+ },
+ "successes": 715,
+ "first_success": 134,
+ "last100": 270.1059778067762,
+ "solved_at": 306,
+ "snapshots": {
+  "800": {
+   "mean": 272.238614915453,
+   "successes": 48
+  },
+  "900": {
+   "mean": 249.03593169925895,
+   "successes": 43
+  },
+  "1000": {
+   "mean": 269.2233589753184,
+   "successes": 47
+  }
+ }
+}

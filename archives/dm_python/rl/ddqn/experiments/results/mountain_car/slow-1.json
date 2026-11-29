@@ -1,0 +1,20 @@
+{
+ "env": "mountain_car",
+ "label": "slow",
+ "seed": 1,
+ "hyper": {
+  "eta": 0.001,
+  "n": 3,
+  "eps_episodes": 400
+ },
+ "successes": 418,
+ "first_success": 336,
+ "last100": -143.37,
+ "solved_at": null,
+ "snapshots": {
+  "1000": {
+   "mean": -138.74,
+   "successes": 100
+  }
+ }
+}
