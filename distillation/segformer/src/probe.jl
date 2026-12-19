@@ -25,7 +25,7 @@ using Lux, Reactant, Enzyme, Optimisers, Random, Statistics, Printf, Mmap, Dates
 using TensorBoardLogger, ProgressMeter, JLD2
 include(joinpath(@__DIR__, "NpyMmap.jl")); using .NpyMmap
 
-const ROOT    = "/data/embed/cityscape"
+const ROOT    = "/cache/embed/cityscape"
 const NC      = 19
 const OUT     = joinpath(dirname(@__DIR__), "output")
 const WEIGHTS = joinpath(OUT, "weights")                   # probe_<tag>.jld2
@@ -53,7 +53,7 @@ Base.@kwdef struct Config
 end
 
 feat_path(feat, split) = joinpath(ROOT, Printf.format(Printf.Format(FEATF[feat]), split))
-logit_path(split)      = "/data/tmp/cityscape/segformer/$split.logits.npy"   # made by python/cache.py
+logit_path(split)      = "/cache/tmp/segformer/$split.logits.npy"   # made by python/cache.py
 gt_path(split)         = joinpath(ROOT, split, "gt_trainid.npy")
 
 struct Data

@@ -162,10 +162,10 @@ The inputs are memmapped `.npy` caches. They are not in this repo.
 
 | input | path | made by |
 |---|---|---|
-| DINOv3 tokens | `/data/embed/cityscape/dino/dinov3-vitl16-pretrain-lvd1689m/<split>.patch.npy` | the embedding cache (not included) |
-| I-JEPA tokens | `/data/embed/cityscape/jepa/ijepa_vitg16_22k/<split>.tokens.npy` | the embedding cache (not included) |
-| gtFine trainIds, image paths | `/data/embed/cityscape/<split>/{gt_trainid,paths}.npy` | the embedding cache (not included) |
-| teacher logits | `/data/tmp/cityscape/segformer/<split>.logits.npy` | `python/cache.py` |
+| DINOv3 tokens | `/cache/embed/cityscape/dino/dinov3-vitl16-pretrain-lvd1689m/<split>.patch.npy` | the embedding cache (not included) |
+| I-JEPA tokens | `/cache/embed/cityscape/jepa/ijepa_vitg16_22k/<split>.tokens.npy` | the embedding cache (not included) |
+| gtFine trainIds, image paths | `/cache/embed/cityscape/<split>/{gt_trainid,paths}.npy` | the embedding cache (not included) |
+| teacher logits | `/cache/tmp/segformer/<split>.logits.npy` | `python/cache.py` |
 
 ## Run
 
@@ -174,6 +174,12 @@ Run everything from this directory. The Julia shebangs set `GLIBC_TUNABLES=glibc
 `key=value`, and Greek keys are typed in Greek.
 
 Set up both environments:
+
+With the master CMake (`~/workspace/CMakeLists.txt`, build dir `~/workspace/build`) the whole chain is one target:
+`ninja gh_notebooks.distillation.segformer` builds the input caches (`embed.cityscape`, `embed.cityscape.segformer`),
+the envs (`.instantiate`), the three final heads (`.final_dino`, `.final_jepa`, `.final_dino_bf16`) and the figure
+(`.figure`); `.sweep_dino` / `.sweep_jepa` run the Optuna studies. Training and figure steps run only when their output
+is missing, so delete a `probe_*.jld2` to retrain it. See `CMakeLists.txt`.
 
 ```bash
 julia --project=. -e 'using Pkg; Pkg.instantiate()'

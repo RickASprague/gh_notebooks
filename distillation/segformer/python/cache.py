@@ -1,7 +1,7 @@
-"""SegFormer-B5 teacher logits for Cityscapes at HALF resolution -> /data/tmp/cityscape/segformer/.
+"""SegFormer-B5 teacher logits for Cityscapes at HALF resolution -> /cache/tmp/segformer/.
 
-Same preprocessing as /data/embed/utils/embed/cityscape.py (which made the DINOv3 / I-JEPA / gtFine
-cache in /data/embed/cityscape), so row i of every output is /data/embed/cityscape/<split>/paths.npy[i]:
+Same preprocessing as /cache/embed/cityscape/src/cityscape.py (which made the DINOv3 / I-JEPA / gtFine
+cache in /cache/embed/cityscape), so row i of every output is /cache/embed/cityscape/<split>/paths.npy[i]:
 
   - leftImg8bit 2048x1024 -> 1024x512, PIL Image.resize(BILINEAR) on uint8 RGB (antialiased), no crop
   - rescale 1/255, ImageNet mean/std (SegFormer processor defaults), float32 input
@@ -9,8 +9,8 @@ cache in /data/embed/cityscape), so row i of every output is /data/embed/citysca
   - capture the decode-head logits: 1/4 input res, pre-softmax, not upsampled
 
 Writes
-  /data/tmp/cityscape/segformer/<split>.logits.npy  [N,19,128,256] f16
-  /data/tmp/cityscape/segformer/<split>.card.json   provenance
+  /cache/tmp/segformer/<split>.logits.npy  [N,19,128,256] f16
+  /cache/tmp/segformer/<split>.card.json   provenance
 
     cd <this project dir>         # needs `uv sync` first
     uv run python/cache.py                       # train val test
@@ -33,8 +33,8 @@ from transformers import SegformerForSemanticSegmentation
 
 MODEL = "nvidia/segformer-b5-finetuned-cityscapes-1024-1024"
 SRC = Path("/data/datasets/cityscape")
-INDEX = Path("/data/embed/cityscape")          # paths.npy row order shared with the embed cache
-OUT = Path("/data/tmp/cityscape/segformer")
+INDEX = Path("/cache/embed/cityscape")          # paths.npy row order shared with the embed cache
+OUT = Path("/cache/tmp/segformer")
 SIZE = (1024, 512)                              # (W, H)
 MEAN, STD = [0.485, 0.456, 0.406], [0.229, 0.224, 0.225]
 

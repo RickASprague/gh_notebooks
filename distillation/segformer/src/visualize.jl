@@ -19,11 +19,11 @@ const N0f8 = Colors.FixedPointNumbers.N0f8
 include(joinpath(@__DIR__, "NpyMmap.jl")); using .NpyMmap
 
 const NC   = 19
-const EMB  = "/data/embed/cityscape"
+const EMB  = "/cache/embed/cityscape"
 const WEIGHTS = joinpath(dirname(@__DIR__), "output", "weights")
 const FEATF = Dict("dino" => "$EMB/dino/dinov3-vitl16-pretrain-lvd1689m/val.patch.npy",
                    "jepa" => "$EMB/jepa/ijepa_vitg16_22k/val.tokens.npy")
-const LOGITS = "/data/tmp/cityscape/segformer/val.logits.npy"
+const LOGITS = "/cache/tmp/segformer/val.logits.npy"
 # Cityscapes trainId palette (cityscapesScripts labels.py); 255 → black
 const PALETTE = RGB{N0f8}[RGB{N0f8}(r / 255, g / 255, b / 255) for (r, g, b) ∈ (
     (128, 64, 128), (244, 35, 232), (70, 70, 70), (102, 102, 156), (190, 153, 153), (153, 153, 153),
