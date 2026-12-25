@@ -1,0 +1,19 @@
+[project]
+name = "latent-prediction-flux2"
+version = "0.1.0"
+description = "DINOv3 / I-JEPA tokens -> FLUX.2 VAE latent: Python side (frozen encoders, FLUX.2 decoder, ImageNet loader), via PythonCall"
+requires-python = ">=3.12,<3.13"
+dependencies = ["torch==2.15.0", "torchvision==0.29.2", "transformers==5.23.0", "diffusers==0.42.1", "accelerate==1.15.0",
+                "numpy==2.5.4", "pillow==13.0.0", "scipy==1.18.1", "h5py==3.16.0", "tensorboard==2.21.0"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu132" }
+torchvision = { index = "pytorch-cu132" }
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true

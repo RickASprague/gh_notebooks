@@ -5,3 +5,4 @@ cmake_minimum_required(VERSION 3.20)
 project(gh_notebooks NONE)
 
 add_subdirectory(distillation/segformer)   # gh_notebooks.distillation.segformer
+add_subdirectory(latent_prediction/flux2)  # gh_notebooks.latent_prediction.flux2
