@@ -1,0 +1,90 @@
+Loading weights:   0%|          | 0/645 [00:00<?, ?it/s]Loading weights:   4%|▍         | 28/645 [00:00<00:03, 201.24it/s]Loading weights:   8%|▊         | 49/645 [00:00<00:06, 95.32it/s] Loading weights:  10%|▉         | 62/645 [00:00<00:07, 77.91it/s]Loading weights:  12%|█▏        | 77/645 [00:00<00:07, 78.89it/s]Loading weights:  14%|█▍        | 93/645 [00:01<00:06, 80.83it/s]Loading weights:  17%|█▋        | 109/645 [00:01<00:06, 80.04it/s]Loading weights:  19%|█▉        | 122/645 [00:01<00:06, 86.12it/s]Loading weights:  20%|██        | 132/645 [00:01<00:06, 81.61it/s]Loading weights:  22%|██▏       | 141/645 [00:01<00:06, 80.48it/s]Loading weights:  24%|██▎       | 153/645 [00:01<00:05, 85.37it/s]Loading weights:  25%|██▌       | 162/645 [00:01<00:06, 79.65it/s]Loading weights:  28%|██▊       | 179/645 [00:02<00:04, 99.91it/s]Loading weights:  29%|██▉       | 190/645 [00:02<00:05, 83.90it/s]Loading weights:  32%|███▏      | 205/645 [00:02<00:05, 84.76it/s]Loading weights:  34%|███▍      | 221/645 [00:02<00:05, 82.43it/s]Loading weights:  37%|███▋      | 237/645 [00:02<00:05, 81.11it/s]Loading weights:  39%|███▉      | 253/645 [00:02<00:04, 81.27it/s]Loading weights:  41%|████▏     | 267/645 [00:03<00:04, 88.25it/s]Loading weights:  43%|████▎     | 277/645 [00:03<00:04, 87.61it/s]Loading weights:  44%|████▍     | 287/645 [00:03<00:04, 74.87it/s]Loading weights:  47%|████▋     | 301/645 [00:03<00:04, 76.25it/s]Loading weights:  49%|████▉     | 317/645 [00:03<00:04, 75.57it/s]Loading weights:  52%|█████▏    | 333/645 [00:03<00:03, 82.29it/s]Loading weights:  54%|█████▍    | 349/645 [00:04<00:03, 78.85it/s]Loading weights:  57%|█████▋    | 365/645 [00:04<00:03, 82.86it/s]Loading weights:  59%|█████▊    | 378/645 [00:04<00:02, 89.67it/s]Loading weights:  60%|██████    | 388/645 [00:04<00:03, 85.20it/s]Loading weights:  62%|██████▏   | 397/645 [00:04<00:03, 76.71it/s]Loading weights:  64%|██████▍   | 413/645 [00:04<00:02, 85.38it/s]Loading weights:  66%|██████▌   | 423/645 [00:05<00:02, 86.02it/s]Loading weights:  67%|██████▋   | 432/645 [00:05<00:02, 81.99it/s]Loading weights:  69%|██████▉   | 444/645 [00:05<00:02, 85.63it/s]Loading weights:  70%|███████   | 453/645 [00:05<00:02, 79.12it/s]Loading weights:  71%|███████▏  | 461/645 [00:05<00:02, 71.42it/s]Loading weights:  74%|███████▍  | 477/645 [00:05<00:02, 70.25it/s]Loading weights:  76%|███████▋  | 493/645 [00:05<00:01, 85.68it/s]Loading weights:  78%|███████▊  | 503/645 [00:06<00:01, 85.50it/s]Loading weights:  79%|███████▉  | 512/645 [00:06<00:01, 81.51it/s]Loading weights:  81%|████████  | 521/645 [00:06<00:01, 79.56it/s]Loading weights:  82%|████████▏ | 531/645 [00:06<00:01, 74.78it/s]Loading weights:  84%|████████▍ | 541/645 [00:06<00:01, 79.22it/s]Loading weights:  86%|████████▋ | 557/645 [00:06<00:01, 76.36it/s]Loading weights:  89%|████████▉ | 573/645 [00:06<00:00, 80.11it/s]Loading weights:  91%|█████████▏| 589/645 [00:07<00:00, 76.29it/s]Loading weights:  93%|█████████▎| 603/645 [00:07<00:00, 87.29it/s]Loading weights:  95%|█████████▌| 613/645 [00:07<00:00, 83.71it/s]Loading weights:  96%|█████████▋| 622/645 [00:07<00:00, 75.79it/s]Loading weights:  99%|█████████▉| 637/645 [00:07<00:00, 78.45it/s]Loading weights: 100%|██████████| 645/645 [00:07<00:00, 83.00it/s]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/black-forest-labs/FLUX.2-dev: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'black-forest-labs/FLUX.2-dev'.
+/home/sprague_rick/workspace/ml/dl/ras/rung0/ijepa/.venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.
+/home/sprague_rick/workspace/ml/dl/ras/rung0/ijepa/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+ijepa2flux (bf16, Reactant + Enzyme): 1408 → 128, predictor 11.31M params → /home/sprague_rick/workspace/ml/dl/ras/rung0/ijepa/build/ijepa2flux
+compiled eval forward: 42 s
+step      0/20000  loss NaN  r2_mean -1.1600  r2_pooled -1.1605  cos -0.0007     0 img/s  gpu 14.3 GiB (torch 2.2)
+compiled shuffle buffer: 2 s
+shuffle buffer full (8192 pairs)
+first step (includes XLA compile of the training step): 114 s
+step   1000/20000  loss 0.6215  r2_mean +0.4713  r2_pooled +0.4718  cos 0.6758   397 img/s  gpu 50.4 GiB (torch 6.2)
+step   2000/20000  loss 0.4520  r2_mean +0.5520  r2_pooled +0.5527  cos 0.7346   391 img/s  gpu 51.1 GiB (torch 6.2)
+step   3000/20000  loss 0.3942  r2_mean +0.5835  r2_pooled +0.5843  cos 0.7561   389 img/s  gpu 50.8 GiB (torch 6.2)
+step   4000/20000  loss 0.3800  r2_mean +0.5997  r2_pooled +0.6005  cos 0.7668   387 img/s  gpu 50.9 GiB (torch 6.2)
+step   5000/20000  loss 0.3639  r2_mean +0.6109  r2_pooled +0.6117  cos 0.7741   388 img/s  gpu 51.0 GiB (torch 6.2)
+step   6000/20000  loss 0.3540  r2_mean +0.6189  r2_pooled +0.6198  cos 0.7795   388 img/s  gpu 50.9 GiB (torch 6.2)
+step   7000/20000  loss 0.3447  r2_mean +0.6247  r2_pooled +0.6257  cos 0.7833   388 img/s  gpu 50.5 GiB (torch 6.2)
+step   8000/20000  loss 0.3386  r2_mean +0.6299  r2_pooled +0.6308  cos 0.7866   388 img/s  gpu 50.5 GiB (torch 6.2)
+step   9000/20000  loss 0.3410  r2_mean +0.6335  r2_pooled +0.6345  cos 0.7890   388 img/s  gpu 51.0 GiB (torch 6.2)
+step  10000/20000  loss 0.3327  r2_mean +0.6377  r2_pooled +0.6387  cos 0.7916   388 img/s  gpu 50.9 GiB (torch 6.2)
+step  11000/20000  loss 0.3334  r2_mean +0.6411  r2_pooled +0.6420  cos 0.7937   388 img/s  gpu 50.7 GiB (torch 6.2)
+step  12000/20000  loss 0.3259  r2_mean +0.6435  r2_pooled +0.6445  cos 0.7954   388 img/s  gpu 51.5 GiB (torch 6.2)
+step  13000/20000  loss 0.3248  r2_mean +0.6457  r2_pooled +0.6467  cos 0.7968   389 img/s  gpu 51.2 GiB (torch 6.2)
+step  14000/20000  loss 0.3236  r2_mean +0.6480  r2_pooled +0.6490  cos 0.7982   389 img/s  gpu 51.9 GiB (torch 6.2)
+step  15000/20000  loss 0.3235  r2_mean +0.6499  r2_pooled +0.6509  cos 0.7994   389 img/s  gpu 50.9 GiB (torch 6.2)
+step  16000/20000  loss 0.3255  r2_mean +0.6513  r2_pooled +0.6523  cos 0.8004   389 img/s  gpu 50.9 GiB (torch 6.2)
+step  17000/20000  loss 0.3255  r2_mean +0.6526  r2_pooled +0.6536  cos 0.8012   389 img/s  gpu 50.7 GiB (torch 6.2)
+step  18000/20000  loss 0.3235  r2_mean +0.6535  r2_pooled +0.6545  cos 0.8017   389 img/s  gpu 50.6 GiB (torch 6.2)
+step  19000/20000  loss 0.3226  r2_mean +0.6541  r2_pooled +0.6551  cos 0.8021   389 img/s  gpu 50.8 GiB (torch 6.2)
+step  20000/20000  loss 0.3259  r2_mean +0.6543  r2_pooled +0.6553  cos 0.8022   389 img/s  gpu 50.6 GiB (torch 6.2)
+done: 20000 steps in 109.6 min → /home/sprague_rick/workspace/ml/dl/ras/rung0/ijepa/build/ijepa2flux
+┌ Warning: Failed to import jax. Tracing jax functions invoked with pycall won't be supported.
+│   exception =
+│    Python: ModuleNotFoundError: No module named 'jax'
+│    Python stacktrace: none
+│    Stacktrace:
+│      [1] pythrow()
+│        @ PythonCall.Core ~/.julia/packages/PythonCall/trYos/src/Core/err.jl:77
+│      [2] errcheck
+│        @ ~/.julia/packages/PythonCall/trYos/src/Core/err.jl:10 [inlined]
+│      [3] pyimport
+│        @ ~/.julia/packages/PythonCall/trYos/src/Core/builtins.jl:1474 [inlined]
+│      [4] __init__()
+│        @ ReactantPythonCallExt ~/.julia/packages/Reactant/WAyHI/ext/ReactantPythonCallExt/ReactantPythonCallExt.jl:15
+│      [5] run_module_init(mod::Module, i::Int64)
+│        @ Base ./loading.jl:1443
+│      [6] register_restored_modules(sv::Core.SimpleVector, pkg::Base.PkgId, path::String)
+│        @ Base ./loading.jl:1431
+│      [7] _include_from_serialized(pkg::Base.PkgId, path::String, ocachepath::String, depmods::Vector{Any}; register::Bool)
+│        @ Base ./loading.jl:1319
+│      [8] _include_from_serialized
+│        @ ./loading.jl:1274 [inlined]
+│      [9] _require_search_from_serialized(pkg::Base.PkgId, sourcepath::String, build_id::UInt128, stalecheck::Bool; reasons::Dict{String, Int64}, DEPOT_PATH::Vector{String})
+│        @ Base ./loading.jl:2115
+│     [10] __require_prelocked(pkg::Base.PkgId, env::Nothing)
+│        @ Base ./loading.jl:2627
+│     [11] _require_prelocked(uuidkey::Base.PkgId, env::Nothing)
+│        @ Base ./loading.jl:2493
+│     [12] _require_prelocked(uuidkey::Base.PkgId)
+│        @ Base ./loading.jl:2487
+│     [13] run_extension_callbacks(extid::Base.ExtensionId)
+│        @ Base ./loading.jl:1607
+│     [14] run_extension_callbacks(pkgid::Base.PkgId)
+│        @ Base ./loading.jl:1644
+│     [15] run_package_callbacks(modkey::Base.PkgId)
+│        @ Base ./loading.jl:1460
+│     [16] _require_prelocked(uuidkey::Base.PkgId, env::String)
+│        @ Base ./loading.jl:2501
+│     [17] macro expansion
+│        @ ./loading.jl:2421 [inlined]
+│     [18] macro expansion
+│        @ ./lock.jl:376 [inlined]
+│     [19] __require(into::Module, mod::Symbol)
+│        @ Base ./loading.jl:2386
+│     [20] require(into::Module, mod::Symbol)
+│        @ Base ./loading.jl:2362
+│     [21] include(mod::Module, _path::String)
+│        @ Base ./Base.jl:306
+│     [22] exec_options(opts::Base.JLOptions)
+│        @ Base ./client.jl:317
+│     [23] _start()
+│        @ Base ./client.jl:550
+└ @ ReactantPythonCallExt ~/.julia/packages/Reactant/WAyHI/ext/ReactantPythonCallExt/ReactantPythonCallExt.jl:19
+┌ Warning: `ifelse` with different element-types in Reactant works by promoting the element-type to the common type. This is semantically different from the behavior of `ifelse` in Base. Use with caution
+└ @ Reactant.TracedRNumberOverrides ~/.julia/packages/Reactant/WAyHI/src/TracedRNumber.jl:626
+/home/sprague_rick/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 68 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

@@ -21,8 +21,8 @@ include(joinpath(@__DIR__, "NpyMmap.jl")); using .NpyMmap
 const NC   = 19
 const EMB  = "/cache/embed/cityscape"
 const WEIGHTS = joinpath(dirname(@__DIR__), "output", "weights")
-const FEATF = Dict("dino" => "$EMB/dino/dinov3-vitl16-pretrain-lvd1689m/val.patch.npy",
-                   "jepa" => "$EMB/jepa/ijepa_vitg16_22k/val.tokens.npy")
+const FEATF = Dict("dino" => "$EMB/dinov3/dinov3-vitl16-pretrain-lvd1689m/val.patch.npy",
+                   "jepa" => "$EMB/ijepa/ijepa_vitg16_22k/val.tokens.npy")
 const LOGITS = "/cache/tmp/segformer/val.logits.npy"
 # Cityscapes trainId palette (cityscapesScripts labels.py); 255 → black
 const PALETTE = RGB{N0f8}[RGB{N0f8}(r / 255, g / 255, b / 255) for (r, g, b) ∈ (

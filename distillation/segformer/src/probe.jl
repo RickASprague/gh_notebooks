@@ -35,8 +35,8 @@ const RUNS    = joinpath(LOGS, "runs")                     # TensorBoard logdir
 const CLASSES = ["road", "sidewalk", "building", "wall", "fence", "pole", "traffic light", "traffic sign",
                  "vegetation", "terrain", "sky", "person", "rider", "car", "truck", "bus", "train",
                  "motorcycle", "bicycle"]
-const FEATF   = Dict("dino" => "dino/dinov3-vitl16-pretrain-lvd1689m/%s.patch.npy",
-                     "jepa" => "jepa/ijepa_vitg16_22k/%s.tokens.npy")
+const FEATF   = Dict("dino" => "dinov3/dinov3-vitl16-pretrain-lvd1689m/%s.patch.npy",
+                     "jepa" => "ijepa/ijepa_vitg16_22k/%s.tokens.npy")
 const BF16    = Core.BFloat16
 
 Base.@kwdef struct Config

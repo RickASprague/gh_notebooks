@@ -162,8 +162,8 @@ The inputs are memmapped `.npy` caches. They are not in this repo.
 
 | input | path | made by |
 |---|---|---|
-| DINOv3 tokens | `/cache/embed/cityscape/dino/dinov3-vitl16-pretrain-lvd1689m/<split>.patch.npy` | the embedding cache (not included) |
-| I-JEPA tokens | `/cache/embed/cityscape/jepa/ijepa_vitg16_22k/<split>.tokens.npy` | the embedding cache (not included) |
+| DINOv3 tokens | `/cache/embed/cityscape/dinov3/dinov3-vitl16-pretrain-lvd1689m/<split>.patch.npy` | the embedding cache (not included) |
+| I-JEPA tokens | `/cache/embed/cityscape/ijepa/ijepa_vitg16_22k/<split>.tokens.npy` | the embedding cache (not included) |
 | gtFine trainIds, image paths | `/cache/embed/cityscape/<split>/{gt_trainid,paths}.npy` | the embedding cache (not included) |
 | teacher logits | `/cache/tmp/segformer/<split>.logits.npy` | `python/cache.py` |
 
